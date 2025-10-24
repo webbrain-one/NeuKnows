@@ -1,0 +1,519 @@
+     <table style="width: 100%;">
+            <tr><td colspan="8" style="font-size: 2em;font-weight:bold;text-align: center;">学生课表</td></tr>
+            <tr><td colspan="8" style="font-size: 1.5em;font-weight:bold;text-align: center;">2024-2025学年春季</td></tr>
+            <tr><td colspan="8">学号:20225972&nbsp;&nbsp;&nbsp; 学生姓名:石展&nbsp;&nbsp;&nbsp;所属班级: 计算机2202&nbsp;&nbsp;&nbsp;总学分:21.5</td></tr>
+
+    </table>
+    <table width="100%" id="manualArrangeCourseTable" align="center" class="gridtable"  style="text-align:center" border="1">
+        <thead>
+            <tr>
+                <th style="background-color:#DEEDF7;" height="10px" width="">节次/周次</th>
+                  <th style="background-color:#DEEDF7;">
+                      <font size="2px">星期日</font>
+                  </th>
+                  <th style="background-color:#DEEDF7;">
+                      <font size="2px">星期一</font>
+                  </th>
+                  <th style="background-color:#DEEDF7;">
+                      <font size="2px">星期二</font>
+                  </th>
+                  <th style="background-color:#DEEDF7;">
+                      <font size="2px">星期三</font>
+                  </th>
+                  <th style="background-color:#DEEDF7;">
+                      <font size="2px">星期四</font>
+                  </th>
+                  <th style="background-color:#DEEDF7;">
+                      <font size="2px">星期五</font>
+                  </th>
+                  <th style="background-color:#DEEDF7;">
+                      <font size="2px">星期六</font>
+                  </th>
+            </tr>
+        </thead>
+
+          <tr>
+              <td style="background-color:#EEFF00">
+                  <font size="2px"> 第一节</font>
+              </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+软件工程        (A087347)
+        (印莹,张添淼)
+        <br style="mso-data-placement: same-cell">
+        (10  1号A102(浑南校区))
+        
+                            </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+机器学习        (A087491)
+        (曹鹏)
+        <br style="mso-data-placement: same-cell">
+        (9-11单,12-14  信息A101(浑南校区))
+        <br style="mso-data-placement: same-cell">
+接口技术        (A087410)
+        (王彤,刘晨,刘莹)
+        <br style="mso-data-placement: same-cell">
+        (1-8  1号A304(浑南校区))
+        
+                            </td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+软件工程        (A087347)
+        (印莹,张添淼)
+        <br style="mso-data-placement: same-cell">
+        (1-2,4-8  生命B101(浑南校区))
+        
+                            </td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+机器学习        (A087491)
+        (曹鹏)
+        <br style="mso-data-placement: same-cell">
+        (9-11单,12-14  1号A204(浑南校区))
+        <br style="mso-data-placement: same-cell">
+操作系统        (A087348)
+        (侯帅,冯时)
+        <br style="mso-data-placement: same-cell">
+        (1-8  1号A405(浑南校区))
+        
+                            </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+          </tr>
+          <tr>
+              <td style="background-color:#EEFF00">
+                  <font size="2px"> 第二节</font>
+              </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+          </tr>
+          <tr>
+              <td style="background-color:#EEFF00">
+                  <font size="2px"> 第三节</font>
+              </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+操作系统        (A087348)
+        (侯帅,冯时)
+        <br style="mso-data-placement: same-cell">
+        (1-12  1号A405(浑南校区))
+        
+                            </td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+软件工程        (A087347)
+        (印莹,张添淼)
+        <br style="mso-data-placement: same-cell">
+        (10  1号A102(浑南校区))
+        <br style="mso-data-placement: same-cell">
+软件工程        (A087347)
+        (印莹,张添淼)
+        <br style="mso-data-placement: same-cell">
+        (1-2,4-8  1号A301(浑南校区))
+        
+                            </td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+操作系统        (A087348)
+        (侯帅,冯时)
+        <br style="mso-data-placement: same-cell">
+        (1-8  1号A304(浑南校区))
+        
+                            </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+接口技术        (A087410)
+        (王彤,刘晨,刘莹)
+        <br style="mso-data-placement: same-cell">
+        (1-7  1号A304(浑南校区))
+        
+                            </td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+软件工程        (A087347)
+        (印莹,张添淼)
+        <br style="mso-data-placement: same-cell">
+        (1-2  1号A102(浑南校区))
+        
+                            </td>
+          </tr>
+          <tr>
+              <td style="background-color:#EEFF00">
+                  <font size="2px"> 第四节</font>
+              </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+          </tr>
+          <tr>
+              <td style="background-color:#33BB00">
+                  <font size="2px"> 第五节</font>
+              </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+机器学习        (A087491)
+        (曹鹏)
+        <br style="mso-data-placement: same-cell">
+        (13-14  1号A402(浑南校区))
+        <br style="mso-data-placement: same-cell">
+计算机体系结构        (A087409)
+        (乔百友)
+        <br style="mso-data-placement: same-cell">
+        (1-8  1号A305(浑南校区))
+        
+                            </td>
+                            <td rowspan="4" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+操作系统课程设计        (A089159)
+        (冯时)
+        <br style="mso-data-placement: same-cell">
+        (13-14  1号B409-微机室(浑南校区))
+        
+                            </td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+操作系统课程设计        (A089159)
+        (冯时)
+        <br style="mso-data-placement: same-cell">
+        (12-14  1号B401-微机室(浑南校区))
+        <br style="mso-data-placement: same-cell">
+计算机体系结构        (A087409)
+        (乔百友)
+        <br style="mso-data-placement: same-cell">
+        (1-7单  信息A101(浑南校区))
+        
+                            </td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+软件工程        (A087347)
+        (印莹,张添淼)
+        <br style="mso-data-placement: same-cell">
+        (9  生命B201(浑南校区))
+        
+                            </td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+软件工程        (A087347)
+        (印莹,张添淼)
+        <br style="mso-data-placement: same-cell">
+        (9  生命B201(浑南校区))
+        <br style="mso-data-placement: same-cell">
+计算机体系结构        (A087409)
+        (乔百友)
+        <br style="mso-data-placement: same-cell">
+        (1-8  1号A302(浑南校区))
+        
+                            </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+          </tr>
+          <tr>
+              <td style="background-color:#33BB00">
+                  <font size="2px"> 第六节</font>
+              </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+          </tr>
+          <tr>
+              <td style="background-color:#33BB00">
+                  <font size="2px"> 第七节</font>
+              </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+机器学习        (A087491)
+        (曹鹏)
+        <br style="mso-data-placement: same-cell">
+        (9-12  1号A402(浑南校区))
+        
+                            </td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+操作系统课程设计        (A089159)
+        (冯时)
+        <br style="mso-data-placement: same-cell">
+        (12-14  1号B401-微机室(浑南校区))
+        
+                            </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+          </tr>
+          <tr>
+              <td style="background-color:#33BB00">
+                  <font size="2px"> 第八节</font>
+              </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+          </tr>
+          <tr>
+              <td style="background-color:pink">
+                  <font size="2px"> 第九节</font>
+              </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+形势与政策(3)        (A087437)
+        (梁媛,李光莉)
+        <br style="mso-data-placement: same-cell">
+        (7-8  建筑A302(浑南校区))
+        
+                            </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                            <td rowspan="4" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+操作系统课程设计        (A089159)
+        (冯时)
+        <br style="mso-data-placement: same-cell">
+        (12-14  1号B401-微机室(浑南校区))
+        
+                            </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+          </tr>
+          <tr>
+              <td style="background-color:pink">
+                  <font size="2px"> 第十节</font>
+              </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+          </tr>
+          <tr>
+              <td style="background-color:pink">
+                  <font size="2px"> 第十一节</font>
+              </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                            <td rowspan="2" style="backGround-Color:#ffffff;font-size:12px;text-align: center">
+接口技术        (A087410)
+        (王彤,刘晨,刘莹)
+        <br style="mso-data-placement: same-cell">
+        (8  1号A304(浑南校区))
+        
+                            </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+          </tr>
+          <tr>
+              <td style="background-color:pink">
+                  <font size="2px"> 第十二节</font>
+              </td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+                        <td style="backGround-Color:#ffffff;font-size:12px"></td>
+          </tr>
+    </table>
+        <table style="border: #0b90f4 1px solid;width: 100%;border-collapse: collapse">
+            <tr>
+                <td colspan="8">各校区作息时间说明:</td>
+            </tr>
+                    <tr>
+                        <td style="border: #2e9ad0 1px solid" rowspan="2">南湖校区</td>
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第一节     08:00~
+    08:45
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第二节     08:55~
+    09:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第三节     10:00~
+    10:45
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第四节     10:55~
+    11:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第五节     14:00~
+    14:45
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第六节     14:55~
+    15:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第七节     16:00~
+    16:45
+</td>
+                    </tr><tr>
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第八节     16:55~
+    17:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第九节     18:30~
+    19:15
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第十节     19:25~
+    20:10
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第十一节     20:20~
+    21:05
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第十二节     21:15~
+    22:00
+</td>
+                    
+                            <td style="border: #2e9ad0 1px solid"></td>
+                            <td style="border: #2e9ad0 1px solid"></td>
+                    </tr>
+                    <tr>
+                        <td style="border: #2e9ad0 1px solid" rowspan="2">东校区</td>
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第一节     08:00~
+    08:45
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第二节     08:55~
+    09:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第三节     10:00~
+    10:45
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第四节     10:55~
+    11:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第五节     14:00~
+    14:45
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第六节     14:55~
+    15:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第七节     16:00~
+    16:45
+</td>
+                    </tr><tr>
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第八节     16:55~
+    17:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第九节     18:30~
+    19:15
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第十节     19:25~
+    20:10
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第十一节     20:20~
+    21:05
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第十二节     21:15~
+    22:00
+</td>
+                    
+                            <td style="border: #2e9ad0 1px solid"></td>
+                            <td style="border: #2e9ad0 1px solid"></td>
+                    </tr>
+                    <tr>
+                        <td style="border: #2e9ad0 1px solid" rowspan="2">网络区</td>
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第一节     08:00~
+    08:45
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第二节     08:55~
+    09:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第三节     10:00~
+    10:45
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第四节     10:55~
+    11:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第五节     14:00~
+    14:45
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第六节     14:55~
+    15:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第七节     16:00~
+    16:45
+</td>
+                    </tr><tr>
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第八节     16:55~
+    17:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第九节     18:30~
+    19:15
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第十节     19:25~
+    20:10
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第十一节     20:20~
+    21:05
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第十二节     21:15~
+    22:00
+</td>
+                    
+                            <td style="border: #2e9ad0 1px solid"></td>
+                            <td style="border: #2e9ad0 1px solid"></td>
+                    </tr>
+                    <tr>
+                        <td style="border: #2e9ad0 1px solid" rowspan="2">浑南校区</td>
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第一节     08:30~
+    09:15
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第二节     09:25~
+    10:10
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第三节     10:30~
+    11:15
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第四节     11:25~
+    12:10
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第五节     14:00~
+    14:45
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第六节     14:55~
+    15:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第七节     16:00~
+    16:45
+</td>
+                    </tr><tr>
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第八节     16:55~
+    17:40
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第九节     18:30~
+    19:15
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第十节     19:25~
+    20:10
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第十一节     20:20~
+    21:05
+</td>
+                    
+                        <td style="border: #2e9ad0 1px solid;mso-number-format:'\@';">第十二节     21:15~
+    22:00
+</td>
+                    
+                            <td style="border: #2e9ad0 1px solid"></td>
+                            <td style="border: #2e9ad0 1px solid"></td>
+                    </tr>
+
+        </table>
+

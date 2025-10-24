@@ -1,0 +1,41 @@
+# ===================================================================
+# IDE and OS files
+# ===================================================================
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# ===================================================================
+# Backend (Java / Maven)
+# ===================================================================
+/backend/target/
+/backend/*.log
+/backend/hs_err_pid*
+/backend/.mvn/
+
+# 敏感配置文件 (后端)
+/backend/src/main/resources/application.properties
+
+# ===================================================================
+# Frontend (Node.js / Vue / React)
+# ===================================================================
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.pnp.*
+/frontend/build/
+/frontend/.env.local
+/frontend/.env*.local
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+/frontend/coverage/
+
+# ===================================================================
+# General log files
+# ===================================================================
+logs/
+*.log
